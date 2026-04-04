@@ -1,0 +1,22 @@
+[
+    {
+        "name": "Google",
+        "slug": "google",
+        "count": 120
+    },
+    {
+        "name": "Amazon",
+        "slug": "amazon",
+        "count": 95
+    },
+    {
+        "name": "Microsoft",
+        "slug": "microsoft",
+        "count": 80
+    },
+    {
+        "name": "Adobe",
+        "slug": "adobe",
+        "count": 60
+    }
+]
